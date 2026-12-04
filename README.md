@@ -12,6 +12,24 @@
 
 [eBay Scraper](https://oxy.yt/Qapz) is a sophisticated solution designed to gather data from eBay website in real time and without a hassle. This quick guide will detail the process of scraping eBay using Oxylabs' Scraper API.
 
+- [What does an eBay scraper do?](#what-does-an-ebay-scraper-do)
+- [How it works](#how-it-works)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Learn more](#learn-more)
+- [Contacts](#contacts)
+
+## What does an eBay scraper do?
+
+An eBay scraper collects publicly available data from eBay pages so you don't gather it by
+hand. Give it a URL and it returns product listings, prices, bids, seller details and shipping options as HTML, parsed JSON or Markdown.
+
+eBay serves much of its content through JavaScript and blocks plain HTTP clients that request too
+many pages, so a simple script stops working quickly. Oxylabs runs each request through a
+residential proxy, renders the page and retries on failure, so you get the page content instead of
+a block page. You send a URL for any items, categories and search results; the API returns the result.
+
 ### How it works
 
 You can get eBay results by providing your own URLs to our service. We can return the HTML, parsed JSON, or Markdown output of any eBay page you like.
@@ -69,3 +87,66 @@ Find code examples for other programming languages [**here**](https://github.com
 With Oxylabs’ eBay Scraper, publicly available data extraction will feel effortless. From product information to customer reviews – you’ll have all the data you need. If you have further queries, you can contact us via live chat or [email](mailto:support@oxylabs.io), and we’ll sort out your concerns in no time.
 
 Also, check this tutorial on [pypi](https://pypi.org/project/Ebay-scraper-api/)
+
+## Practical use cases
+
+| Use case | What you collect |
+| --- | --- |
+| Price monitoring | Current prices and discounts on the listings you track |
+| Competitor research | What rival sellers list, at what price, and how often it changes |
+| Product and market research | Which products appear for a search term, and in what order |
+| Catalogue enrichment | Titles, images, descriptions and attributes for your own catalogue |
+| Review and rating analysis | Ratings and review volume as signals of demand and quality |
+| Trend spotting | New arrivals and category movement over time |
+
+## Why choose Oxylabs?
+
+- **Gets through anti-bot defenses:** eBay pages come back as content instead of a block page.
+- **Built-in proxy management:** a 177M+ rotating proxy pool across 195 countries, so you don't manage IPs yourself.
+- **Structured output on demand:** results as clean JSON, HTML or Markdown, instead of parsing raw pages yourself.
+- **Reliable success rates:** built to keep working as the target site's markup and anti-bot defenses change.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=ebay-scraper&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### Is it legal to scrape eBay?
+
+Scraping publicly available data is generally allowed, but it depends on your jurisdiction, the data
+you collect and how you use it. Respect the site's terms, avoid personal data and get legal advice
+for your specific project.
+
+### What output formats can I get?
+
+HTML, parsed JSON or Markdown. Markdown is the most convenient when the result goes into an LLM
+prompt or a knowledge base.
+
+### Can I get results for a specific country?
+
+Yes. Set `geo_location` in the payload and the request is made from that country, so prices,
+currency and availability match what a local shopper sees.
+
+### Do I have to handle CAPTCHAs, proxies or retries?
+
+No. Proxy rotation, CAPTCHA handling, JavaScript rendering and retries are part of the API. You send
+a URL and get the result back.
+
+### How many pages can I request at once?
+
+The API is built for scale and the limit depends on your plan — see
+[pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=ebay-scraper&groupid=877). Requests run in parallel, and you are charged for
+successful results.
+
+## Learn more
+
+- [Oxylabs Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=ebay-scraper&groupid=877) — all parameters and request samples.
+- [Web API pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=ebay-scraper&groupid=877)
+- [All Oxylabs integrations](https://oxylabs.io/resources/integrations?utm_source=github&utm_medium=referral&utm_content=ebay-scraper&groupid=877)
+
+Other e-commerce scraping repositories: [Amazon Scraper](https://github.com/oxylabs/amazon-scraper), [eBay Scraper](https://github.com/oxylabs/ebay-scraper), [Etsy Scraper](https://github.com/oxylabs/etsy-scraper), [Shein Scraper](https://github.com/oxylabs/shein-scraper), [Walmart Scraper](https://github.com/oxylabs/walmart-scraper), [AliExpress Scraper](https://github.com/oxylabs/aliexpress-scraper), [Zara Scraper](https://github.com/oxylabs/zara-scraper)
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=ebay-scraper&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
