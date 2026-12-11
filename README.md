@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-[eBay Scraper](https://oxy.yt/Qapz) is a sophisticated solution designed to gather data from eBay website in real time and without a hassle. This quick guide will detail the process of scraping eBay using Oxylabs' Scraper API.
+Oxylabs’ [eBay Scraper](https://oxylabs.io/products/web-api/scrape/ecommerce/ebay?utm_source=github&utm_medium=referral&utm_content=ebay-scraper&groupid=877) is a dedicated endpoint for collecting public eBay data in real time. This quick guide details the process of scraping eBay with [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=ebay-scraper&groupid=877).
 
 - [What does an eBay scraper do?](#what-does-an-ebay-scraper-do)
 - [How it works](#how-it-works)
@@ -29,6 +29,8 @@ eBay serves much of its content through JavaScript and blocks plain HTTP clients
 many pages, so a simple script stops working quickly. Oxylabs runs each request through a
 residential proxy, renders the page and retries on failure, so you get the page content instead of
 a block page. You send a URL for any items, categories and search results; the API returns the result.
+
+> **About this guide:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. It is kept for customers who already use Web Scraper API. If you are new to Oxylabs, use [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=ebay-scraper&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=ebay-scraper&groupid=877) instead.
 
 ### How it works
 
@@ -84,7 +86,7 @@ Find code examples for other programming languages [**here**](https://github.com
 }
 ```
 
-With Oxylabs’ eBay Scraper, publicly available data extraction will feel effortless. From product information to customer reviews – you’ll have all the data you need. If you have further queries, you can contact us via live chat or [email](mailto:support@oxylabs.io), and we’ll sort out your concerns in no time.
+With Oxylabs’ eBay Scraper, publicly available data extraction will feel effortless. From product information to customer reviews – you’ll have all the data you need.
 
 Also, check this tutorial on [pypi](https://pypi.org/project/Ebay-scraper-api/)
 
